@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priya Rathaur - Art & Craft Educator Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+</head>
+
+<body>
+    <!-- 3D Background Canvas -->
+    <div id="three-container"></div>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <button id="lightbox-prev" class="lightbox-prev">&#10094;</button>
+        <img id="lightbox-img" class="lightbox-img" src="" alt="">
+        <button id="lightbox-next" class="lightbox-next">&#10095;</button>
+        <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Header -->
+        <header class="site-header">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Priya Rathaur</h1>
+                    <p>Art & Craft Educator</p>
+                </div>
+                <nav class="site-nav">
+                    <ul>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#experience" class="nav-link">Experience</a></li>
+                        <li><a href="#skills" class="nav-link">Skills</a></li>
+                        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                        <li><a href="#education" class="nav-link">Education</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero-section" id="about">
+            <div class="hero-container">
+                <div class="hero-text">
+                    <h2>Creative Art & Craft Educator</h2>
+                    <p class="hero-subtitle">Inspiring young minds through hands-on artistic exploration</p>
+                    <div class="hero-buttons">
+                        <a href="#gallery" class="btn btn-primary">View Portfolio</a>
+                        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="images/photo.png" alt="Priya Rathaur - Art Teacher" class="profile-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- Professional Summary -->
+        <section class="summary-section" id="professional-summary">
+            <div class="section-header">
+                <h2>Professional Summary</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="summary-content">
+                <p>Dedicated and creative Art & Craft Teacher with an M.A. in Drawing & Painting and practical teaching
+                    experience with students through the Navy Welfare and Wellness Association (NWWA). Skilled in
+                    drawing, painting, craft activities, and creative classroom instruction. Passionate about
+                    encouraging students to explore their creativity through hands-on art activities and developing
+                    their artistic skills in a positive learning environment.</p>
+            </div>
+        </section>
+
+        <!-- Core Skills -->
+        <section class="skills-section" id="skills">
+            <div class="section-header">
+                <h2>Core Competencies</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Artistic Techniques</h3>
+                    <ul>
+                        <li>Drawing & Sketching</li>
+                        <li>Painting & Colour Work</li>
+                        <li>Glass Painting</li>
+                        <li>Pot Decoration</li>
+                        <li>Paper & Decorative Crafts</li>
+                        <li>Mixed-Media Art Activities</li>
+                        <li>Traditional Art & Craft Techniques</li>
+                        <li>Creative Art Projects</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Teaching Expertise</h3>
+                    <ul>
+                        <li>Creative Classroom Activities</li>
+                        <li>Student Engagement</li>
+                        <li>Lesson Planning</li>
+                        <li>Art & Craft Demonstrations</li>
+                        <li>Classroom Management</li>
+                        <li>Student Assessment & Feedback</li>
+                        <li>Hindi & English Communication</li>
+                        <li>Art Theory Fundamentals</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Professional Experience -->
+        <section class="experience-section" id="experience">
+            <div class="section-header">
+                <h2>Professional Experience</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="experience-timeline">
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <h3>Art & Craft Teacher</h3>
+                        <div class="experience-meta">
+                            <span class="organization">Navy Welfare and Wellness Association (NWWA)</span>
+                            <span class="period">Vizag | 6 Months</span>
+                        </div>
+                    </div>
+                    <div class="experience-description">
+                        <ul>
+                            <li>Taught drawing and art & craft activities to students in a structured classroom
+                                environment.</li>
+                            <li>Conducted practical activities to develop students' creativity, imagination, and
+                                artistic skills.</li>
+                            <li>Guided students in drawing, painting, craft work, and decorative art activities.</li>
+                            <li>Demonstrated different art techniques and helped students complete individual and group
+                                projects.</li>
+                            <li>Encouraged students to participate actively in creative activities and express their
+                                ideas through art.</li>
+                            <li>Maintained a positive and supportive learning environment.</li>
+                            <li>Provided individual guidance to students according to their abilities and learning
+                                levels.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Art Exhibitions & Achievements -->
+        <section class="achievements-section">
+            <div class="section-header">
+                <h2>Art Exhibitions & Achievements</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="achievements-content">
+                <p>Artwork exhibited at Acharya Narendra Dev Mahila Mahavidyalaya, Kanpur.</p>
+                <p>Participated in art exhibitions organized at various colleges and educational institutions.</p>
+                <p>Presented original artwork and paintings in exhibitions, demonstrating creativity and proficiency in
+                    visual arts.</p>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section class="education-section" id="education">
+            <div class="section-header">
+                <h2>Education & Qualifications</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="education-timeline">
+                <div class="education-item">
+                    <h3>Master of Arts (M.A.) – Drawing & Painting</h3>
+                    <div class="education-details">
+                        <span class="institution">C.S.J.M. University, Kanpur</span>
+                        <span class="year">2010 | 72.80%</span>
+                    </div>
+                </div>
+                <div class="education-item">
+                    <h3>Bachelor of Arts (B.A.)</h3>
+                    <div class="education-details">
+                        <span class="institution">C.S.J.M. University, Kanpur</span>
+                        <span class="year">2008 | 54.33%</span>
+                    </div>
+                </div>
+                <div class="education-item">
+                    <h3>Intermediate</h3>
+                    <div class="education-details">
+                        <span class="institution">Uttar Pradesh Board – S.S. B.I.C., Kalyanpur</span>
+                        <span class="year">2005 | 64.44%</span>
+                    </div>
+                </div>
+                <div class="education-item">
+                    <h3>High School</h3>
+                    <div class="education-details">
+                        <span class="institution">U.P. M.P.L. Inter College</span>
+                        <span class="year">2003 | 63.83%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="certifications-section">
+                <h3>Professional Qualifications & Certificates</h3>
+                <div class="certifications-list">
+                    <span class="certificate-tag">Certificate in Fevicryl Hobby Ideas – 2005</span>
+                    <span class="certificate-tag">Certificate in Virtuoso Egypt: The Gallery of Art – 2007</span>
+                    <span class="certificate-tag">Certificate in ChikituShi 8th Kala Mela – Pot Decoration, Glass
+                        Painting & Saree Wearing – 2008</span>
+                    <span class="certificate-tag">Master Diploma in Computer Information & System Management –
+                        2009</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Art Gallery -->
+        <section class="gallery-section" id="gallery">
+            <div class="section-header">
+                <h2>Art Gallery</h2>
+                <div class="section-divider"></div>
+                <p class="gallery-subtitle">A collection of artistic works demonstrating versatility across mediums and
+                    techniques</p>
+            </div>
+
+            <!-- Gallery Filter Buttons -->
+            <div class="gallery-categories">
+                <button class="category-btn active" data-category="all">All Works</button>
+                <button class="category-btn" data-category="paintings">Paintings</button>
+                <button class="category-btn" data-category="miniature">Miniature Art</button>
+                <button class="category-btn" data-category="sketching">Sketching & Drawing</button>
+                <button class="category-btn" data-category="printmaking">Print Making</button>
+                <button class="category-btn" data-category="sculpture">Sculpture</button>
+                <button class="category-btn" data-category="collage">Collage & Mixed Media</button>
+                <button class="category-btn" data-category="crafts">Crafts</button>
+            </div>
+
+            <!-- Section: Tanjore Mural & Miniature Art -->
+            <div class="gallery-section-title" data-section="miniature">
+                <h3>Tanjore Mural & Miniature Art</h3>
+                <p>Traditional Tanjore mural relief work and classical miniature watercolor paintings</p>
+            </div>
+            <div class="gallery-container" id="art-gallery">
+                <div class="gallery-item" data-category="miniature">
+                    <img src="images/Art/1-Tanjaur_Mural_Paniting-Krishna_Arjuna.jpg"
+                        alt="Tanjaur Mural Painting Krishna Arjuna" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Tanjaur Mural Painting</h3>
+                        <p>Krishna Arjuna - Traditional Tanjore art</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="miniature">
+                    <img src="images/Art/2-Tanjur_Mural_Painting-Krishna.JPG" alt="Tanjur Mural Painting Krishna"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Tanjur Mural Painting</h3>
+                        <p>Krishna - Classical miniature style</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="miniature">
+                    <img src="images/Art/3-Water_Color_Miniature_Painting.JPG" alt="Water Color Miniature Painting"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Water Color Miniature</h3>
+                        <p>Delicate watercolor miniature</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="miniature">
+                    <img src="images/Art/4-_Miniature_Painting.JPG" alt="Miniature Painting" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Miniature Painting</h3>
+                        <p>Detailed traditional miniature</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="miniature">
+                    <img src="images/Art/5-_Miniature_Painting.JPG" alt="Miniature Painting" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Miniature Painting</h3>
+                        <p>Traditional miniature style</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="miniature">
+                    <img src="images/Art/6-_Miniature_paiting.JPG" alt="Miniature Painting" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Miniature Painting</h3>
+                        <p>Fine detail miniature art</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section: Oil Painting (Theme - Music) -->
+            <div class="gallery-section-title" data-section="paintings">
+                <h3>Oil Painting (Theme - Music)</h3>
+                <p>Oil paintings inspired by musical ragas, performance, and melody</p>
+            </div>
+            <div class="gallery-container gallery-sub-container">
+                <div class="gallery-item" data-category="paintings">
+                    <img src="images/Art/Oil_painting_Theme-Music1.JPG" alt="Oil Painting Theme Music" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Oil Painting - Raga Theme</h3>
+                        <p>Expressive musical interpretation</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="paintings">
+                    <img src="images/Art/Oil_painting_Theme-Music_.JPG" alt="Oil Painting Theme Music" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Oil Painting - Melodic Flow</h3>
+                        <p>Contemporary themed oil artwork</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="paintings">
+                    <img src="images/Art/Oil_Painting-Theme-music.JPG" alt="Oil Painting Theme Music" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Oil Painting - Harmony</h3>
+                        <p>Theme-based music painting</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="paintings">
+                    <img src="images/Art/Oil_Paiting_Theme-Music_.JPG" alt="Oil Painting Theme Music" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Oil Painting - Musical Duet</h3>
+                        <p>Artistic representation of music</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="paintings">
+                    <img src="images/Art/Oil_Painting-1.JPG" alt="Oil Painting" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Oil Painting - Instrumentalists</h3>
+                        <p>Traditional oil painting technique</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="paintings">
+                    <img src="images/Art/Oil_Painting.JPG" alt="Oil Painting" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Oil Painting - Rhythmic Symphony</h3>
+                        <p>Classical oil artwork</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section: Collage Painting -->
+            <div class="gallery-section-title" data-section="collage">
+                <h3>Collage Painting</h3>
+                <p>Mixed media, fabric, leaf, and paper collage art compositions</p>
+            </div>
+            <div class="gallery-container gallery-sub-container">
+                <div class="gallery-item" data-category="collage">
+                    <img src="images/Art/Collage.JPG" alt="Collage" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Mixed Media Collage</h3>
+                        <p>Abstract collage composition</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="collage">
+                    <img src="images/Art/Collage_2.JPG" alt="Collage" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Paper & Fabric Collage</h3>
+                        <p>Creative collage work</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="collage">
+                    <img src="images/Art/Leaf_Collage.JPG" alt="Leaf Collage" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Leaf Collage</h3>
+                        <p>Natural organic materials art</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="collage">
+                    <img src="images/Art/Paper_collage.JPG" alt="Paper Collage" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Paper Collage</h3>
+                        <p>Intricate paper art technique</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section: Texture Painting -->
+            <div class="gallery-section-title" data-section="paintings">
+                <h3>Texture Painting</h3>
+                <p>Heavy impasto work and innovative watercolor texture designs</p>
+            </div>
+            <div class="gallery-container gallery-sub-container">
+                <div class="gallery-item" data-category="paintings">
+                    <img src="images/Art/Texture_Painting.JPG" alt="Texture Painting" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Texture Painting</h3>
+                        <p>Heavy impasto texturing</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="paintings">
+                    <img src="images/Art/Texture_paiting_water_color.JPG" alt="Texture Water Color" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Texture Painting - Water Color</h3>
+                        <p>Watercolor texture technique</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section: Portrait & Live Study Sketching -->
+            <div class="gallery-section-title" data-section="sketching">
+                <h3>Portrait & Live Study Sketching</h3>
+                <p>Observational live sketches, still life, and spiritual portrait studies</p>
+            </div>
+            <div class="gallery-container gallery-sub-container">
+                <div class="gallery-item" data-category="sketching">
+                    <img src="images/Art/Live_study_Potraint.JPG" alt="Live Study Portrait" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Live Study Portrait - Male Figure</h3>
+                        <p>Observational drawing from life</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="sketching">
+                    <img src="images/Art/Live_study_Potraint-2.JPG" alt="Live Study Portrait" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Live Study Portrait - Female Figure</h3>
+                        <p>Detailed charcoal portrait rendering</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="sketching">
+                    <img src="images/Art/Live_Study_Potraint-3.JPG" alt="Live Study Portrait" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Live Study Portrait - Character Study</h3>
+                        <p>Observational life sketch</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="sketching">
+                    <img src="images/Art/Live_Study_Sketching.JPG" alt="Live Study Sketching" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Live Study Sketching</h3>
+                        <p>Observational anatomy study</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="sketching">
+                    <img src="images/Art/Live_Study_Potraint-4.JPG" alt="Live Study Portrait" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Live Study Portrait - Expression</h3>
+                        <p>Expressive portrait study</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="sketching">
+                    <img src="images/Art/Live_Study_Potrait_-2.JPG" alt="Live Study Portrait" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Live Study Portrait - Head Study</h3>
+                        <p>Fine art portrait drawing</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="sketching">
+                    <img src="images/Art/Potraint2.JPG" alt="Portrait" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Portrait - Classic Study</h3>
+                        <p>Traditional graphite portrait</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="sketching">
+                    <img src="images/Art/Potraint_Budda.JPG" alt="Portrait Buddha" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Portrait - Buddha</h3>
+                        <p>Spiritual and peaceful portrait study</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="sketching">
+                    <img src="images/Art/Sketching_Still_Life_Statue.JPG" alt="Sketching Still Life Statue"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Still Life Sketching</h3>
+                        <p>Statue study drawing</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section: Landscape Painting -->
+            <div class="gallery-section-title" data-section="paintings">
+                <h3>Landscape Painting</h3>
+                <p>Scenic nature observations in oil and watercolor mediums</p>
+            </div>
+            <div class="gallery-container gallery-sub-container">
+                <div class="gallery-item" data-category="paintings">
+                    <img src="images/Art/Landscape2.JPG" alt="Landscape" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Landscape - Sunset</h3>
+                        <p>Nature scenic landscape painting</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="paintings">
+                    <img src="images/Art/Landscape_Water_Color.JPG" alt="Landscape Water Color" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Landscape - Water Color</h3>
+                        <p>Vibrant watercolor scenery</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="paintings">
+                    <img src="images/Art/Landscape.JPG" alt="Landscape" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Landscape - Mountain View</h3>
+                        <p>Scenic mountain landscape painting</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section: Printmaking (Lino Cut) -->
+            <div class="gallery-section-title" data-section="printmaking">
+                <h3>Printmaking (Lino Cut)</h3>
+                <p>Carved relief prints demonstrating linoleum block printing techniques</p>
+            </div>
+            <div class="gallery-container gallery-sub-container">
+                <div class="gallery-item" data-category="printmaking">
+                    <img src="images/Art/Print_Making_Leno_cut.JPG" alt="Print Making Lino Cut" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Print Making - Lino Cut</h3>
+                        <p>Intricate linoleum carved print</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="printmaking">
+                    <img src="images/Art/Print_making_leno_cut-3.JPG" alt="Print Making Lino Cut" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Print Making - Lino Cut Detail</h3>
+                        <p>Traditional relief printmaking</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="printmaking">
+                    <img src="images/Art/Print_making_leno_cut-4.JPG" alt="Print Making Lino Cut" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Print Making - Abstract Composition</h3>
+                        <p>Artistic relief print work</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="printmaking">
+                    <img src="images/Art/Print_making_leno_cut-5.JPG" alt="Print Making Lino Cut" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Print Making - Nature Print</h3>
+                        <p>Detailed lino print study</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="printmaking">
+                    <img src="images/Art/Print_Making_Leno_Cut-2.JPG" alt="Print Making Lino Cut" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Print Making - Figure Study</h3>
+                        <p>Carved linoleum block print</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="printmaking">
+                    <img src="images/Art/Print_making_lenu_cut-3.JPG" alt="Print Making Lino Cut" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Print Making - Graphic Forms</h3>
+                        <p>Relief print composition</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section: Glass & Fabric Painting -->
+            <div class="gallery-section-title" data-section="crafts">
+                <h3>Glass & Fabric Painting</h3>
+                <p>Decorative reverse glass painting and fabric textile art</p>
+            </div>
+            <div class="gallery-container gallery-sub-container">
+                <div class="gallery-item aspect-fit-card" data-category="crafts">
+                    <img src="images/Art/Glass_Painting.JPG" alt="Glass Painting" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Glass Painting</h3>
+                        <p>Decorative reverse glass painting</p>
+                    </div>
+                </div>
+                <div class="gallery-item aspect-fit-card" data-category="crafts">
+                    <img src="images/Art/Fabric_Painting.JPG" alt="Fabric Painting" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Fabric Painting</h3>
+                        <p>Textile design and hand painting</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section: Sculpture -->
+            <div class="gallery-section-title" data-section="sculpture">
+                <h3>Sculpture</h3>
+                <p>Three-dimensional plaster and clay sculptural studies exploring forms and rhythm</p>
+            </div>
+            <div class="gallery-container gallery-sub-container">
+                <div class="gallery-item" data-category="sculpture">
+                    <img src="images/Art/Sculpture_Theme_Rythm.JPG" alt="Sculpture Theme Rhythm" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Sculpture - Rhythm Theme</h3>
+                        <p>Three-dimensional rhythmic composition</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="sculpture">
+                    <img src="images/Art/Sculpture-2.JPG" alt="Sculpture" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Sculpture - Form Study</h3>
+                        <p>Clay/plaster sculpture composition</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="sculpture">
+                    <img src="images/Art/sculpture.JPG" alt="Sculpture" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Sculpture - Abstract Figure</h3>
+                        <p>Three-dimensional modern art sculpture</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section: Craft Work -->
+            <div class="gallery-section-title" data-section="crafts">
+                <h3>Craft Work</h3>
+                <p>Handicraft pot decoration, flower-making, and modeling crafts</p>
+            </div>
+            <div class="gallery-container gallery-sub-container">
+                <div class="gallery-item aspect-fit-card" data-category="crafts">
+                    <img src="images/Art/Craft_Work_Pot_on_Flower_Making.JPG" alt="Craft Work Pot Flower Making"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Pot Decoration & Flower Making</h3>
+                        <p>Handicraft pot decoration</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section: Folk Art (Lok Kala) -->
+            <div class="gallery-section-title" data-section="paintings">
+                <h3>Folk Art (Lok Kala)</h3>
+                <p>Traditional Indian folk art paintings expressing cultural motifs</p>
+            </div>
+            <div class="gallery-container gallery-sub-container">
+                <div class="gallery-item aspect-fit-card" data-category="paintings">
+                    <img src="images/Art/Lok_Kala_Painting.JPG" alt="Lok Kala Painting" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Folk Art - Lok Kala</h3>
+                        <p>Traditional Indian folk painting</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section: Drafting Painting -->
+            <div class="gallery-section-title" data-section="paintings">
+                <h3>Drafting Painting</h3>
+                <p>Symmetrical technical layout drawings and ornamental designs</p>
+            </div>
+            <div class="gallery-container gallery-sub-container">
+                <div class="gallery-item aspect-fit-card" data-category="paintings">
+                    <img src="images/Art/Aalekhen_Painting.JPG" alt="Aalekhen Painting" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h3>Drafting Painting - Aalekhen</h3>
+                        <p>Symmetrical drafting design illustration</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Gallery -->
+        <section class="certifications-section" id="certifications">
+            <div class="section-header">
+                <h2>Professional Certifications</h2>
+                <div class="section-divider"></div>
+                <p class="certifications-subtitle">Recognized achievements and qualifications in art education</p>
+            </div>
+            <div class="certifications-container" id="certifications-grid">
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="section-header">
+                <h2>Get in Touch</h2>
+                <div class="section-divider"></div>
+                <p class="contact-subtitle">I'm available for art workshops, teaching positions, and collaborative
+                    projects</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>Location</h4>
+                        <p>Kanpur, India</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Phone</h4>
+                        <p>+91-8810830036</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Email</h4>
+                        <p>priya.rathaur.art@email.com</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Priya Rathaur</h3>
+                    <p>Art & Craft Educator</p>
+                </div>
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <p>Let's create something beautiful together</p>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Priya Rathaur. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
